@@ -1,0 +1,23 @@
+{{Monster
+|Name=Packmate
+|CR=1
+|Size=Small
+|Type=Construct
+|Hit Dice=Construct 2
+|Base Statistics=BAB +1, BF +0, BR +0, BW +0
+|Abilities=Str 16 Dex 11 Con - Int 8 Wis 12 Cha 7
+|HP=24
+|Initiative=+0
+|Movement=30 ft
+|Space/Reach=5 ft/5 ft
+|Attacks=Slam +5, 1d3+3, 20/x2.
+|AC=15 (+1 size, +4 Natural), touch 11, flat-footed 15
+|Special Defenses=Construct traits, Darkvision 60'
+|Skills=Climb +6, Swim +5
+|Feats=Toughness
+|Treasure=None.
+}}
+
+;Creation
+*Body requires 50 gp for body
+*Animation requires 1,260 gp worth of arcane components and 93 xp.

@@ -1,0 +1,1 @@
+Moved to <http://wiki.bertball.com/system8/Basics.md>

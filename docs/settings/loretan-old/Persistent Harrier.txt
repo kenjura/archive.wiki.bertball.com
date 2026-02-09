@@ -1,0 +1,23 @@
+{{Monster
+|Name=Persistent Harrier
+|CR=1
+|Size=Small
+|Type=Construct
+|Hit Dice=Construct 2
+|Base Statistics=BAB +1, BF +0, BR +0, BW +0
+|Abilities=Str 12 Dex 16 Con - Int 11 Wis 10 Cha 7
+|HP=21
+|Initiative=+3
+|Movement=40 ft
+|Space/Reach=5 ft/5 ft
+|Attacks=Spike +3, 1d6+1, 20/x2.
+|AC=18 (+1 size, +3 Dex, +4 Natural Armor), touch 14, flat-footed 15
+|Special Defenses=Construct traits, Darkvision 60'
+|Skills=Jump +14, Tumble +12
+|Feats=Acrobatic
+|Treasure=None.
+}}
+
+;Creation
+*Body requires 50 gp of Light crossbow
+*Animation requires 1,250 gp worth of arcane components and 93 xp.

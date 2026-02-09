@@ -1,0 +1,18 @@
+For unclaimed gold, use the following example as a guide:
+
+(party receives 8,000 gp)
+
+*1,000 gp for Circe
+*1,000 gp for Hawk
+*1,000 gp for Saranac
+*1,000 gp for Calyx
+*1,000 gp for Medine
+*1,000 gp for Claudius
+*1,000 gp for Epinora
+*1,000 gp for party
+
+When you claim your gold, remove the item from limbo. Thus, there is no confusion, and no gold gets created or destroyed.
+
+what is with the stick off the ground?
+[[User:74.74.192.159|74.74.192.159]] 01:22, 13 September 2007 (EDT)
+:Sigh. -[[User:Kenjura|Kenjura]] 12:50, 13 September 2007 (EDT)

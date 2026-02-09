@@ -1,0 +1,25 @@
+{
+  "name": "archive.wiki.bertball.com",
+  "version": "0.1.0",
+  "description": "A private wiki with some TTRPG stuff",
+  "homepage": "https://github.com/kenjura/archive.wiki.bertball.com#readme",
+  "bugs": {
+    "url": "https://github.com/kenjura/archive.wiki.bertball.com/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kenjura/archive.wiki.bertball.com.git"
+  },
+  "license": "ISC",
+  "author": "Andrew London",
+  "type": "commonjs",
+  "main": "none",
+  "scripts": {
+    "build": "ursa generate docs",
+    "start": "ursa serve docs --exclude=legacy/bertball",
+    "test": "none"
+  },
+  "dependencies": {
+    "@kenjura/ursa": "^0.73.0"
+  }
+}

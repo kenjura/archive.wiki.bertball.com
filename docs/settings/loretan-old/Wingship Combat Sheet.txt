@@ -1,0 +1,40 @@
+{{Ship
+|Name=Wingship
+|Image=[[Image:Wingship.jpg|400px]]
+|Size=Colossal
+|Propulsion=Sails
+|Speed=Wind x 80 ft.
+|TTS=4
+|Overage=70 ft
+|Max Course Change=45 degrees
+|AC=-3
+|HP=2400
+|Hardness=5
+|Sail AC=7
+|Sail HP=800
+|Sail Hardness=0
+|Watch=5
+|Complement=20
+|Mounts=Above deck: 2 light, 1 heavy. Gun deck: 12 light or 8 heavy.
+|Configuration=
+<table>
+<tr>
+    <th>Weapon</th><th>Deck</th><th>Firing Arcs</th><th>To Hit</th><th>Damage</th><th>Range</th><th>Crew</th><th>Reload</th>
+</tr>
+<tr>
+    <td>Heavy cannon</td><td>Above</td><td>Bow<td>-8</td><td>6d8</td><td>250/2500</td><td>2-4</td><td>4-2</td>
+</tr>
+<tr>
+    <td>Light cannon</td><td>Above</td><td>Port, bow<td>-8</td><td>3d8</td><td>125/1250</td><td>1-2</td><td>3-1</td>
+</tr>
+<tr>
+    <td>Light cannon</td><td>Above</td><td>Starboard, bow<td>-8</td><td>3d8</td><td>125/1250</td><td>1-2</td><td>3-1</td>
+</tr>
+<tr>
+    <td>4 heavy cannons</td><td>Below</td><td>Port<td>-8</td><td>6d8</td><td>250/2500</td><td>2-4</td><td>4-2</td>
+</tr>
+<tr>
+    <td>4 heavy cannons</td><td>Below</td><td>Starboard<td>-8</td><td>6d8</td><td>250/2500</td><td>2-4</td><td>4-2</td>
+</tr>
+</table>
+}}

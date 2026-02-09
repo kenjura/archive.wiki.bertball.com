@@ -1,0 +1,117 @@
+<!--
+*Imperial Dharma
+*Vedic Dharma
+*[[Zandarism]]
+*[[Druidism]]
+*Shamanism
+-->
+
+==History of Religion==
+Humans and other civilized beings have believed in otherworldly entities, creation myths, and afterlives since time immemorial. The humans of the [[Dragon Isles]] have a long history of shamanism, or worship of the elements, often taking the shape of draconiform gods with striking similarities between hundreds of variations. These religions were brought to the [[Jeweled Coast]] and [[Narga]] in prehistoric times, and evolved into the more sophisticated religions known today.
+
+Most Imperial scholars do not count shamanism, in any form (including the [[Druidism|druid]]-led religion of [[Dacia]]), as a valid religion. Therefore, they are agreed that the first major religion was [[Zandarism]], appearing in the ancient city-states of the [[Indigan]] coast some 4,000 years ago.
+
+The philosophy that was to become [[Dharma]] began to develop shortly thereafter. The first sacred texts were written in the year 355 in the [[Vedic Calendar]]. As the philosophy contradicted many Zandarist tenets, it did not quickly gain popularity among Indigans. Imperial and Indigan scholars are divided as to whom to attribute the first philosophies, a split that led to the divergent faiths of today.
+
+
+==Divine Entities==
+While each religion has its own way of looking at divine power, and their own method of supplication, there are several entities who are generally agreed upon as existing in some form or other. In game terms, these are the deities capable of granting spells.
+
+===Greater Deities===
+{{Generic Table
+|Max Row=7
+|Header1=Deity
+|Header2=Other names
+|Header3=Portfolio
+|Header4=Domains
+|Header5=Alignment
+
+|C1_R1=[[Zandar]]
+|C2_R1=[[Zandahar]]
+|C3_R1=Balance, order, law.
+|C4_R1=Good, law, strength, protection, healing.
+|C5_R1=LG
+
+|C1_R2=[[Talaar]]
+|C2_R2=
+|C3_R2=War, martial prowess, magical power.
+|C4_R2=Chaos, strength, war, magic, destruction.
+|C5_R2=CN
+
+|C1_R3=[[Voenar]]
+|C2_R3=[[Vayanar]]
+|C3_R3=Healing, renewal, love.
+|C4_R3=Good, healing, protection, sun.
+|C5_R3=NG
+
+|C1_R4=[[Arcorar]]
+|C2_R4=[[Arcadar]]
+|C3_R4=Nature, purity, permanence.
+|C4_R4=Animal, plant, fire, earth, water, air.
+|C5_R4=N
+
+|C1_R5=[[Eterar]]
+|C2_R5=[[Eterenar]]
+|C3_R5=Time, space, history, fate.
+|C4_R5=Law, knowledge, magic, travel, luck, death.
+|C5_R5=N
+
+|C1_R6=[[Dalai]]
+|C2_R6=[[Kapu]]
+|C3_R6=Nether, magic, knowledge, deceit, betrayal, undeath.
+|C4_R6=Evil, knowledge, death, magic, trickery.
+|C5_R6=NE
+
+|C1_R7=[[Aio]]
+|C2_R7=
+|C3_R7=Creation, divinity, omniscience.
+|C4_R7=All domains.
+|C5_R7=NG
+
+}}
+
+===Lesser Deities===
+{{Generic Table
+|Max Row=6
+|Header1=Deity
+|Header2=Other names
+|Header3=Portfolio
+|Header4=Domains
+|Header5=Alignment
+
+|C1_R1=[[Varuna]]
+|C2_R1=[[Kanaloa]]
+|C3_R1=Water, the sea, sailing, sea dragons, healing, sustenance.
+|C4_R1=Healing, water, travel, luck.
+|C5_R1=N
+
+|C1_R2=[[Atar]]
+|C2_R2=[[Pele]]
+|C3_R2=Fire, volcanoes, storms, lightning, destruction.
+|C4_R2=Chaos, destruction, fire, sun.
+|C5_R2=N
+
+|C1_R3=[[Mitra]]
+|C2_R3=[[Kuapaka]]
+|C3_R3=Air, the sky, flight, avians, dragons.
+|C4_R3=Air, knowledge, sun, trickery.
+|C5_R3=N
+
+|C1_R4=[[Yama]]
+|C2_R4=[[Lono]]
+|C3_R4=Earth, safety, solidity, growth, nurturing.
+|C4_R4=Earth, healing, protection, plant.
+|C5_R4=N
+
+|C1_R5=[[Akasha]]
+|C2_R5=[[Manna]]
+|C3_R5=Aether, magic, light, love, redemption.
+|C4_R5=Good, healing, magic, protection.
+|C5_R5=NG
+
+|C1_R6=[[Koolapoo]]
+|C2_R6=[[Kolaar]]
+|C3_R6=Nature
+|C4_R6=healing, protection.
+|C5_R6=NG
+}}

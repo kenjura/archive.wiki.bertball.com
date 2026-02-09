@@ -1,0 +1,37 @@
+{{Ship
+|Name=Blood Oath
+|Image=[[Image:Blood Oath.jpg|400px]]
+|Size=Colossal
+|Propulsion=Magic
+|Speed=250 ft (cruise) 500 ft (max)
+|TTS=1 or 0.5
+|Overage=0 ft
+|Max Course Change=45 degrees
+|AC=12
+|HP=6000
+|Hardness=10
+|Sail AC=22
+|Sail HP=2000
+|Sail Hardness=10
+|Watch=n/a
+|Complement=n/a
+|Mounts=Above deck: 5 heavy. Gun deck: 32 heavy (8 per side, 2 decks).
+|Configuration=
+<table>
+<tr>
+    <th>Weapon</th><th>Deck</th><th>Firing Arcs</th><th>To Hit</th><th>Damage</th><th>Range</th><th>Crew</th><th>Reload</th>
+</tr>
+<tr>
+    <td>Heavy cannon x3</td><td>Above</td><td>Port, Bow, Starboard<td>-8</td><td>24d8</td><td>250/2500</td><td>2-4</td><td>4-2</td>
+</tr>
+<tr>
+    <td>Heavy cannon x16</td><td>Below</td><td>Port<td>-8</td><td>96d8</td><td>250/2500</td><td>2-4</td><td>4-2</td>
+</tr>
+<tr>
+    <td>Heavy cannon x16</td><td>Below</td><td>Starboard<td>-8</td><td>96d8</td><td>250/2500</td><td>2-4</td><td>4-2</td>
+</tr>
+<tr>
+    <td>Heavy cannon x2</td><td>Above</td><td>Aft<td>-8</td><td>16d8</td><td>250/2500</td><td>2-4</td><td>4-2</td>
+</tr>
+</table>
+}}

@@ -1,0 +1,24 @@
+{{Monster
+|Name=Cast Iron Cannoneer
+|CR=2
+|Size=Medium
+|Type=Construct
+|Hit Dice=Construct 4
+|Base Statistics=BAB +3, BF +1, BR +1, BW +1
+|Abilities=Str 16 Dex 10 Con - Int 10 Wis 10 Cha 1
+|HP=40
+|Initiative=+0
+|Movement=20 ft
+|Space/Reach=5 ft/5 ft
+|Attacks=Slam +6, 1d6+3, 20/x2.
+|AC=16 (+6 natural armor), touch 10, flat-footed 16
+|Special Defenses=Construct traits, object energy resistance, DR 5/adamantium
+|Skills=Craft (siege weapon) +7, Profession (siege engineer) +12.
+:(Racial bonuses: +5 to Profession (siege engineer))
+|Treasure=None.
+|Harvest=Profession (miner) check x10 lbs of iron (max 200 lbs)
+}}
+
+;Creation
+*Body requires 1000 gp worth of cast iron.
+*Animation requires 5,000 gp worth of arcane components and 240 xp.

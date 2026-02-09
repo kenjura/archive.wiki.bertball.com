@@ -1,0 +1,20 @@
+<includeonly>{{#switch: {{{Numeral}}}
+|1=1st
+|2=2nd
+|3=3rd
+|{{{Numeral}}}th
+}}</includeonly>
+<noinclude>
+Gets an ordinal (e.g. 1st, 2nd, 3rd) from a numeral (e.g. 1, 2, 3).
+
+Expected values:
+*Numeral (any integer)
+
+Test area:
+*0 = {{Ordinal|Numeral=0}}
+*1 = {{Ordinal|Numeral=1}}
+*2 = {{Ordinal|Numeral=2}}
+*3 = {{Ordinal|Numeral=3}}
+*4 = {{Ordinal|Numeral=4}}
+*5 = {{Ordinal|Numeral=5}}
+</noinclude>

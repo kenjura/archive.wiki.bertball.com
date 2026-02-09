@@ -1,0 +1,53 @@
+<table cellspacing="6" cellpadding="4">
+<tr style="background-color: #AAA; color: white;">
+<th colspan="2">
+<div style="float: left;">{{{Name|}}}</div>
+<div style="float: right;">CR {{{CR|}}}</div>
+</th>
+</tr>
+<tr style="background-color: #EEE;">
+<td valign="top" width="50%">
+<!---BASICS--->
+;Size/Type:{{{Size|}}} {{{Type|}}}
+{{#if:{{{Race|}}}|;Race:{{{Race|}}}}}
+{{#if:{{{Hit Dice|}}}|;Hit Dice:{{{Hit Dice|}}}}}
+{{#if:{{{Levels|}}}|;Levels:{{{Levels|}}}}}
+;Abilities:{{{Ability Scores:|}}}
+;Basic Statistics:{{{Base Statistics:|}}}
+</td>
+<td valign="top" width="50%">
+<!---MORE BASICS--->
+;Hit Points:{{{HP|}}}
+;Initiative:{{{Initiative|}}}
+;Movement:{{{Movement|}}}
+;Space/Reach:{{{Space/Reach|}}}
+</tr>
+<tr style="background-color: #EEF;">
+<td valign="top">
+<!---DEFENSE--->
+;AC:{{{AC|}}}
+;Special Defenses:{{{Special Defenses|}}}
+;Saves:{{{Saves|}}}
+</td>
+<td valign="top">
+<!---OFFENSE--->
+;Attacks:{{{Attacks|}}}
+;Special Attacks:{{{Special Attacks|}}}
+</td>
+</tr>
+<tr style="background-color: #EEE;">
+<td valign="top">
+<!---SKILLS/FEATS-->
+;Skills:{{{Skills|}}}
+;Feats:{{{Feats|}}}
+</td>
+<td valign="top">
+<!---SPELLS--->
+{{{Spells|}}}
+</td>
+</tr>
+</table>
+
+{{#if:{{{Possessions|}}}|;Possessions:{{{Possessions|}}}}}
+{{#if:{{{Treasure|}}}|;Treasure:{{{Treasure|}}}}}
+{{#if:{{{Harvest|}}}|;Harvest:{{{Harvest|}}}}}

@@ -1,0 +1,1 @@
+|<noinclude>This is for inserting the pipe character(|) into places where it can't otherwise go, such as inside #if conditional statements in a template.</noinclude>

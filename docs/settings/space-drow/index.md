@@ -1,0 +1,1 @@
+see /settings/spelljammer (or whatever it became)

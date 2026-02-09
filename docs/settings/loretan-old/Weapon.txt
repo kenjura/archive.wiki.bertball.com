@@ -1,0 +1,14 @@
+<div style="margin-right: 10px; border: 1px solid black; padding: 4px;">
+<div style="font-size: 1.5em; font-weight: bold; margin-bottom: 0.5em;">{{{Name|}}}</div>
+<div>{{{Type|}}} weapon</div>
+<div>'''Hand:''' {{{Hand|}}}</div>
+<div>'''Feat:''' {{{Feat|}}}</div>
+<div>'''Damage:''' {{{Damage|}}} {{{DamageType|}}}</div>
+<div>'''Critical:''' {{{Critical|}}}</div>
+{{#ifeq:{{{Type|}}}|Ranged|
+<div>'''Range Increment:''' {{{RangeIncrement|}}}</div>
+<div>'''Maximum Range:''' {{{MaxRange|}}}</div>
+<div>'''Reload:''' {{{Reload|}}}</div>
+|<div>'''Reach:''' {{{Reach|}}}</div>}}
+<div>'''Cost:''' {{{Cost|}}}</div>
+<div>{{{Text|}}}</div>

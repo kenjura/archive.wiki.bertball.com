@@ -1,0 +1,6 @@
+;Damage:1d8
+;Critical:20/x3
+;Type:Piercing
+;Proficiency:Exotic
+
+The warspear may be wielded in one or two hands. In one hand, it may be thrown (range increment 20 ft). In two hands, it is a reach weapon. Like all two-handed hafted weapons, it may be used to make trip attempts (while wielding with two hands). It is a swift action to switch handedness. Like all spears, it can be set to receive a charge.

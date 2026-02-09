@@ -1,0 +1,20 @@
+<div style="float: right; width: 300px; padding: 3px; margin: 10px;">
+[[Image:Nausicaa]]
+<table class="ClassChart">
+<tr class="odd"><th>Type</th><td>[[Wingship]]</td></tr>
+<tr class="odd"><th>Hull Length</th><td>128 ft</td></tr>
+<tr class="odd"><th>Keel Length</th><td>102.4ft</td></tr>
+<tr class="even"><th>Beam</th><td>25.6 ft</td></tr>
+<tr class="odd"><th>Draft</th><td>10.4 ft (keel up)</td></tr>
+<tr class="even"><th>Draft</th><td>18 ft (keel down)</td></tr>
+<tr class="odd"><th>Mast Head Height</th><td>95.5 ft</td></tr>
+<tr class="even"><th>Cabins</th><td>7 (capacity 7-14)</td></tr>
+<tr class="odd"><th>Officers</th><td>5</td></tr>
+<tr class="even"><th>Sailing Crew</th><td>15</td></tr>
+<tr class="odd"><th>Passenger Capacity</th><td>45</td></tr>
+<tr class="even"><th>Cruising Speed</th><td>16 knots</td></tr>
+<tr class="odd"><th>Maximum Speed</th><td>24 knots</td></tr>
+</table>
+</div>
+
+Nausicaa is a [[wingship]], a rare and unusual craft built on the island of [[Skuld]] in [[Narga]]. She was named for a figure in Escali myth, a princess of a sea kingdom beyond the known horizon. Like all wingships, she is capable of long sea voyages, since she can outrun most nautical hazards, and can be sailed as far as her crew can take her. She is a relatively new vessel, about 15 years old, no doubt built as part of a fleet used by Nar rebels against the Empire. How she came to be in the Dragon Isles is open for debate.

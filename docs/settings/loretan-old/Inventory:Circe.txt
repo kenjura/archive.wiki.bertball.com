@@ -1,0 +1,28 @@
+			
+
+;At Hand:	
+*Thong of Cha +4	
+*Hewards handy bra	
+*Iron Wood Sheild +1	
+*Scimatar			
+*Backpack	
+*Dark scimitars
+;Consumable Magic Items:
+*3 potions cure light
+*1 Flask of acid	
+*Pot Neutralize posion
+;Backpacked:
+*Bedroll				
+*2 Caltrops 				
+*Fish Hook			
+*Flint and Steel				
+*Grappling Hook				
+*Common Lamp				
+*Water Skin				
+
+;Foodstuffs:
+*6 days of trail rations
+*1 full waterskin
+
+;Wealth:
+Gold 34587.73 GP

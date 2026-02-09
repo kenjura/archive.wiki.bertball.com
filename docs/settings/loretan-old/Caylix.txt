@@ -1,0 +1,17 @@
+{{Character|
+fgcolor=#fff|
+bgcolor=#000|
+| image=[[Image:None.jpg|250px|Unknown]]|
+| name=Caylix
+| aliases=Unknown
+| gender=Male
+| race=Verian
+| dob=
+| pob=
+| occupation=Thief, pirate
+| affiliations=
+| spouse=None
+| children=None
+| class={{class table|[[Rogue]]|1}}|
+| alignment=[[Chaotic Good]]
+}}

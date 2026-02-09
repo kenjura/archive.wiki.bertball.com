@@ -1,0 +1,1065 @@
+[
+  {
+    "Name" : "Defensive Stance",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Maneuver",
+    "Description" : "At-will, free; you take a defensive stance, allowing you to take two free Dodge, Parry, or Block attempts per round without expending your reaction.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Parry",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Maneuver",
+    "Description" : "Reaction to an incoming melee attack that is going to hit you; roll an attack roll. If it beats the attacker, you turn their attack aside. You suffer disadvantage to the check if you are parrying with a light weapon, but gain advantage if parrying with a shield. You must have a weapon or a shield to parry. You may use this ability once per round as a reaction. You may also ready a standard action to Parry if you choose.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Block",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Maneuver",
+    "Description" : "Reaction to an incoming attack, targeted spell, or area effect that is going to hit you, requires a shield; roll Strength + proficiency + any bonus from your shield. If it beats the attacker, you reduce the incoming damage by 50%. Can be used once per round as a reaction, or you can ready a standard action to Block if you choose. If you roll critical success on a Block check, you block 100% of the damage.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Intervene",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Maneuver",
+    "Description" : "Reaction an attack against an ally within movement range; you rush to interpose yourself between ally and attacker, forcing the attacker to target you instead.",
+    "id" : "Loading...",
+    "Array" : []
+  },
+  {
+    "Name" : "Taunt",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Maneuver",
+    "Description" : "At-will, bonus, range 10; roll a Charisma check against enemy's Wisdom. On success, enemy is compelled to focus attacks on you (all attacks must include you, and every round must include at least one hostile action). Enemy may attempt a Wisdom save each round to end. Doesn't work on subjects that cannot understand you, or cannot feel emotions.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Protector",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When in [[Defensive Stance]], you confer protection to your allies: any melee attacks against adjacent allies suffer disadvantage, and you can use your Parry and Block against them.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Focused Defense",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "During [[Defensive Stance]], you may specify one foe within sight as your sole focus as a free action. Thereafter, you may take up to five free Dodge, Parry, or Block attempts per round without expending your reaction, but only against that target; you may not take any free attempts against any other target.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Toughness",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Mastery",
+    "Description" : "You gain +1 HP per level. You recover from injuries twice as fast. You have advantage to death saving throws.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Shield Wall",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Maneuver",
+    "Description" : "At-will, bonus action, shield required; you set your shield in a specific direction. Until you move, drop the shield, or start a new turn, you gain resistance to any attacks coming from that direction that can be conceivably blocked with a shield (so, not psychic). If you use [[Block]] successfully on an attack coming from that direction, it is entirely mitigated.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Soak",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Maneuver",
+    "Description" : "Reaction to taking damage; roll a Con save against the attack. On success, you convert the damage into non-lethal damage. This doesn't give back any HP right away, but all non-lethal damage is healed with a short rest, and any healing spells will additionally heal twice as much non-lethal damage as they heal lethal damage.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Bonus Defense",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "You may use a bonus action to Block or Parry, if you haven't already used your bonus action in that turn.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Road Block",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "Enemies who attempt to move through your threatened area while you are in [[Defensive Stance]] must beat you in an opposed Strength check, or they are blocked from moving. They only provoke opportunity attacks if they successfully move through your threatened area.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Master of Insults",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "You gain proficiency in the Charisma check used in [[Taunt]].",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Riposte",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When you successfully [[Parry]], you may take an opportunity attack against the attacker.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Revenge",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When you successfully [[Block]], keep track of the damage blocked. On your next successful melee attack against the attacker within 3 rounds, you may add this amount to the damage dealt. You can have only one such ",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Resilience",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Mastery",
+    "Description" : "Each time you suffer damage, you gain Fast Healing 1 for a number of rounds equal to your Con modifier, not to exceed the damage of the attack.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Disarm",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When you successfully [[Parry]], you may roll an additional opposed attack roll against the attacker; if it succeeds, you force them to drop the weapon that you parried (if indeed it is a held weapon). The weapon falls to the ground in their square. They can retrieve it as a move action, although that provokes opportunity attacks.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Counterstrike",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When in [[Defensive Stance]], you can forego causing disadvantage to enemy attacks against adjacent allies; instead, those attacks provoke opportunity attacks from you.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Critical Block",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "Your critical Block range is improved to 16-20.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "I Am Your Shield",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When you use [[Shield Wall]], you create a defensive ",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Pain Tolerance",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Mastery",
+    "Description" : "You gain advantage to any Con save where pain is conceivably a factor. You are immune to pain-based effects. When you are at 0 HP, you can still take non-strenuous actions, such as moving at half speed or talking.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Rebound",
+    "Level" : 4,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When you successfully [[Block]], you can roll a Strength check opposed to your enemy; on success, they are knocked prone. Creatures larger than you have advantage (two sizes larger are immune). Creatures with more than two legs also have advantage.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Aegis of Steel",
+    "Level" : 4,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When in [[Defensive Stance]], you grant resistance against melee attacks to adjacent allies.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Improved Defensive Stance",
+    "Level" : 4,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When in [[Defensive Stance]], you may take five free Dodge, Parry, or Block attempts per round without expending your reaction, instead of two. (With Focused Defense, you may take unlimited attempts against your focus target)",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Fling",
+    "Level" : 5,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When you successfully [[Disarm]] an enemy, you can fling their weapon to a location of your choice up to 20 feet away.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Wide Load",
+    "Level" : 5,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When in [[Defensive Stance]], your threatened area extends an additional 5 feet. This extends the benefit of [[Protector]] and similar abilities by an equal amount.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Iron Curtain",
+    "Level" : 7,
+    "Superschool" : "Combat Style",
+    "School" : "Defense",
+    "Type" : "Upgrade",
+    "Description" : "When in [[Defensive Stance]], you grant adjacent allies resistance against all forms of external damage (not psychic, internal, or poison).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Dodge",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Maneuver",
+    "Description" : "Reaction to an incoming targeted attack; roll a Dex save. If it beats the attack, you avoid it entirely.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Evasion",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Maneuver",
+    "Description" : "You can [[Dodge]] area effects;Instead of rolling against the DC set by the enemy, roll a DC of 10 + 5 per square of movement required to exit the area completely. On success, you leap to the nearest safe square. On failure, you leap as far as the dice indicate and fall prone.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Tumble",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Mastery",
+    "Description" : "You gain the ",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Uncanny Dodge",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Upgrade",
+    "Description" : "You do not require awareness or alertness to [[Dodge]] enemy attacks.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Aerial Attack",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Maneuver",
+    "Description" : "When attacking from at least 10 feet above your opponent using a melee weapon, you inflict critical damage.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Fleet of Foot",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Mastery",
+    "Description" : "You gain +10 movement.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Spring Attack",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Maneuver",
+    "Description" : "At-will, std; you move up to half your movement, then attack, then move up to half your movement again. None of the movement provokes from your attack target. Does use up your movement for the round.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Catfall",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Mastery",
+    "Description" : "You take half damage from falling, and no damage from falling less than 20 feet.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Disengage",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Upgrade",
+    "Description" : "When you successfully [[Dodge]] an attack, you can move up to half your base movement (without provoking opportunity attacks).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Tactical Insertion",
+    "Level" : 5,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Maneuver",
+    "Description" : "When combat starts, remove yourself from the battle map; when you are ready to act, place yourself anywhere within 60 ft of the center of the encounter. If you do not act in the first round, you must place yourself on the map by the end of the first round.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Fleet of Foot, rank 2",
+    "Level" : 5,
+    "Superschool" : "Combat Style",
+    "School" : "Mobility",
+    "Type" : "Mastery",
+    "Description" : "You gain +20 feet of movement (requires and replaces Fleet of Foot, rank 1).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Charge",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Maneuver",
+    "Description" : "At-will, std; you move up to twice your normal movement in a straight line, then attack, gaining advantage to your attack roll.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Offensive Stance",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Maneuver",
+    "Description" : "At-will, free; you enter an offensive stance, favoring quick, decisive action. You gain advantage to Initiative checks and melee damage rolls.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Slam",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Maneuver",
+    "Description" : "At-will, std action; as a normal melee attack, but inflicts critical damage and provokes opportunity attacks. Requires a Strength-based weapon.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Cleave",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Maneuver",
+    "Description" : "When you hit an enemy with a melee attack, you can make another attack with the same weapon against a foe adjacent to the first enemy who is within your reach.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Victory Rush",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Mastery",
+    "Description" : "When you defeat an enemy, you are healed for 1d8+Con. Increases to 2d8 at level 5, 3d8 at level 10, etc.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Great Cleave",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Upgrade",
+    "Description" : "When you [[Cleave]], you can extend the attack to any number of targets, as long as each is adjacent to the previous, and within melee range.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Knockdown",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Maneuver",
+    "Description" : "At-will, std; as a normal melee attack, but if you hit, subject must pass a Strength save or be knocked prone. Subject gains advantage if larger than you, or if it has more than two legs. Requires a Str-based weapon.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Whirlwind Attack",
+    "Level" : 5,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Upgrade",
+    "Description" : "Instead of using Great Cleave, you may take a single attack, rolling to hit once, and rolling for damage once, and apply it to every target in your threatened area.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Bladestorm",
+    "Level" : 7,
+    "Superschool" : "Combat Style",
+    "School" : "Offense",
+    "Type" : "Upgrade",
+    "Description" : "During a Whirlwind Attack, you may move up to half your movement, hitting all enemies within reach throughout the movement.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Sneak Attack",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "Maneuver",
+    "Description" : "At-will, std, subject must be unaware of you; as normal weapon attack, but you inflict critical damage. Requires Dex-based melee weapon or ranged weapon within 30 ft.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Sap",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "Upgrade",
+    "Description" : "When you [[Sneak Attack]] a foe, you can inflict stunned (Con ends) instead of damage using a Dex-based bludgeoning attack.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Kick",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "Maneuver",
+    "Description" : "Reaction, triggered by a spell being cast in your threatened area; roll a Dex-based unarmed attack (by default, inflicts 1 + Str bludgeoning damage). Subject must pass a Con save against your DC, or their spell is interrupted and lost.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Blind",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "Maneuver",
+    "Description" : "At-will, swift, 10-ft range; you throw sand or grit into subject's eyes, blinding them (Con ends). Must hit with ranged attack. Subject must have eyes.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Blitz",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "Upgrade",
+    "Description" : "You can use [[Sneak Attack]] against anyone who hasn't yet acted in the current encounter. (If they happen to act at the same time as you, roll opposed Initiative checks; if you win, you act first.)",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Trip",
+    "Level" : null,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "",
+    "Description" : "",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Sap",
+    "Level" : null,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "",
+    "Description" : "",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Vanish",
+    "Level" : null,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "",
+    "Description" : "",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Expose Armor",
+    "Level" : null,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "",
+    "Description" : "",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Smokescreen",
+    "Level" : null,
+    "Superschool" : "Combat Style",
+    "School" : "Dirty Fighting",
+    "Type" : "",
+    "Description" : "",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Aim",
+    "Level" : 1,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "Maneuver",
+    "Description" : "Bonus action; you carefully line up a shot against a chosen foe, gaining ",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "Maneuver",
+    "Description" : "Bonus action, ranged attack; no damage, but subject is ",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Concussive Shot",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "Maneuver",
+    "Description" : "Bonus action, weapon range, circle 3; no damage, but subjects no longer threatens an area until their next action (Wis negates, fear effect).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Covering Fire",
+    "Level" : 2,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "",
+    "Description" : "",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Multi-Shot",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "Maneuver",
+    "Description" : "Single action; you fire three attacks, each at a different target. All must fit in a cone emanating from your position.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "",
+    "Level" : 3,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "",
+    "Description" : "",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Steady Shot",
+    "Level" : 4,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "Maneuver",
+    "Description" : "Single action; normal ranged attack, plus you gain an extra bonus action.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Volley",
+    "Level" : 5,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "Maneuver",
+    "Description" : "Single action, weapon range, circle 3; normal damage to all in area (Dex save for half).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Kill Shot",
+    "Level" : 5,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "Maneuver",
+    "Description" : "Single action; normal damage, plus, if 3x normal damage would kill the subject, subject must pass a Con save or die instantly.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "",
+    "Level" : 5,
+    "Superschool" : "Combat Style",
+    "School" : "Ranged",
+    "Type" : "",
+    "Description" : "",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Improved Initiative",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Initiative",
+    "Type" : "",
+    "Description" : "Gain advantage to Initiative rolls.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Blitz",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Initiative",
+    "Type" : "",
+    "Description" : "You inflict critical damage against flat-footed targets.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Preparation",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Initiative",
+    "Type" : "",
+    "Description" : "At the beginning of combat (including during a surprise round), you may take an immediate move or swift action before initiative begins.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Vigilance",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Initiative",
+    "Type" : "",
+    "Description" : "You are always forewarned of danger, even while asleep. You become alert one round before each encounter begins (if asleep, you instead awaken and become alert in the first round). You suffer no penalties to Perception to notice danger due to lack of alertness or even unconsciousness.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Tumble",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Agility",
+    "Type" : "",
+    "Description" : "You gain the ",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Extended Reach",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Agility",
+    "Type" : "",
+    "Description" : "Gain +1 square of melee reach.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Spell Mantle",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Concentration",
+    "Type" : "",
+    "Description" : "You may create a Spell Mantle, which is a group of powers whose normal casting time is one swift action or less, for which the target is you. When activated, all spells become active at once, following normal rules (such as Mana cost). The maximum number of spells in this mantle is equal to 1 per point of Concentration.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Suspend Spell",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Concentration",
+    "Type" : "",
+    "Description" : "Something about concentration spells. TBI",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Forward Thinking",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Concentration",
+    "Type" : "",
+    "Description" : "You can borrow an action from your next round to gain a reaction of the same type (i.e. move, swift, std). When your next round comes along, that action is already spent, if the reaction was used.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Clearcasting",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Concentration",
+    "Type" : "",
+    "Description" : "When you critically succeed on a spellcasting check, the next spell you cast (within 3 rds) costs 1 less Mana per Concentration rank.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Dodge",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Dodge",
+    "Type" : "",
+    "Description" : "Reaction to incoming attack or targeted spell; roll a Reflex check against attack's DC; if successful, you avoid the attack entirely.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Evasion",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Dodge",
+    "Type" : "",
+    "Description" : "You can attempt to Dodge area effects. The same roll applies, but you must be within your movement range of a safe square, and the DC increases by +5 per square of movement.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Uncanny Dodge",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Dodge",
+    "Type" : "",
+    "Description" : "You can attempt to Dodge even if you are unaware of the attacker.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Greater Dodge",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Dodge",
+    "Type" : "",
+    "Description" : "Each round, you may attempt to Dodge multiple attacks. Each attempt after the 1st suffers a cumulative -5 penalty.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Block",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Block",
+    "Type" : "",
+    "Description" : "Reaction to an attack in your front arc, requires a shield; roll ",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Defender's Shield",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Block",
+    "Type" : "",
+    "Description" : "You may use Block against attacks affecting adjacent allies.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Shield Wall",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Block",
+    "Type" : "",
+    "Description" : "Swift; you brace your shield for an oncoming onslaught. Until your next turn, you may take unlimited Block attempts against attacks coming from that direction.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Rebound",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Block",
+    "Type" : "",
+    "Description" : "If you reduce the damage of an attack to 0 with Block, the enemy is either pushed back 1 square or knocked prone (their choice). Fails against enemies more than one size above you.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Second Wind",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Fortitude",
+    "Type" : "",
+    "Description" : "Encounter, immediate; you are healed for 25% of your max HP.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Soak",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Fortitude",
+    "Type" : "",
+    "Description" : "When you suffer damage, you can roll Fortitude against the damage dealt; on success, it is subdual damage. Max one success/rd.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Armor Proficiency",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Fortitude",
+    "Type" : "",
+    "Description" : "Increases the maximum Armor Rating of your armor before you encounter encumbrance an amount equal to your Con bonus.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Power Charge",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "On a charge, you inflict 50% bonus damage.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Hamstring",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "Std, melee; normal attack, but imposes 50% movement speed penalty (Fort ends).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Disarming Strike",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "Std, melee; normal attack, but enemy must pass opposed attack roll or lose held weapon.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Power Attack",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "At-will, std, melee; melee attack inflicts +100% damage, but provokes attacks of opportunity.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Devastate",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "Once/rd, free, melee augment; melee attack inflicts +50% weapon vulnerability for 3 rds (stacks and refreshes).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Execute",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "Std, melee, target must be at or below 50% HP; on failed Fort save, target dies, rather than merely being disabled.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Victory Rush",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "When your melee attack fells an opponent, you gain an immediate bonus action to attack again (max once/rd).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Iron Fist",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "Unarmed strike inflicts medium lethal kinetic damage.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Knockdown",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "Your melee attacks also optionally trip (Str negates) or push 5 (Str negates)",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Sunder Armor",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Melee",
+    "Type" : "",
+    "Description" : "At-will, std, melee attack; normal damage, plus enemy suffers -4 penalty to Armor for 3 rds (stacks and refreshes). Penalty cannot exceed the bonus from subject's armor or natural armor.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Parry",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Parry",
+    "Type" : "",
+    "Description" : "As a reaction to an incoming melee attack, you can roll opposed melee (with a size modifier for weapon size). On success, you negate the attack.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Riposte",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Parry",
+    "Type" : "",
+    "Description" : "When you successfully Parry, you may take an immediate attack against your attacker, max once/rd.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Greater Parry",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Parry",
+    "Type" : "",
+    "Description" : "Each round, you may attempt to Parry multiple attacks. Each attempt after the 1st suffers a cumulative -5 penalty.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Hide",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "At-will, swift, requires concealment; you hide, becoming invisible to anyone who fails a Perception check against your Stealth roll. Movement and sound break the effect, as does loss of your concealment.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Move Silently",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "You can stay hidden after using Hide, provided you do not leave concealment, and do not exceed 50% movement rate.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Sneak Attack",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "When you attack an unalert or unaware target in melee, you inflict critical damage. Using a Sneak Attack breaks you out of stealth and makes the target aware of you.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Vanish",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "You may attempt to Hide even while observed, albeit at disadvantage.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Injure",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "When you score a Sneak Attack, you may choose a body part, and inflict an Injury rather than wounds.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Backstab",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "When attacking a target's rear arc, you may use Sneak Attack to inflict critical damage.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Distract",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "Recharge 33%, swift, short range; you throw a rock, or otherwise cause a nuisance at the remote location. Roll Stealth vs Perception for all creatures within 5 squares of the target. On success, creatures are ",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Assassinate",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "Subject of Sneak Attack must pass a Fortitude save against your attack or immediately enter the dying state.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Snipe",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "You may use ranged attacks to Sneak Attack.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Silent Surge",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Stealth",
+    "Type" : "",
+    "Description" : "You may use the charge action without breaking stealth. You may only charge half the normal distance. After charging, you are no longer hidden.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Detect Magic",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Spellcraft",
+    "Type" : "",
+    "Description" : "Baseline ability, shouldn't be a feat. Better detect magic maybe?",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Dispel Magic",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Spellcraft",
+    "Type" : "",
+    "Description" : "Not a feat. Leaving this here to remind players not to take it.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Counterspell",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Spellcraft",
+    "Type" : "",
+    "Description" : "Not a feat. Leaving this here to remind players not to take it.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Master of Shaping",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Spellcraft",
+    "Type" : "",
+    "Description" : "You can remove individually chosen squares from your area spells.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Keen Spell",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Spellcraft",
+    "Type" : "",
+    "Description" : "Gain +2 to spellcasting critical range (stackable once per rank).",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Tenacious Magic",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Spellcraft",
+    "Type" : "",
+    "Description" : "Your magic is harder to dispel or counterspell. The attacker suffers disadvantage to their Spellcraft check.",
+    "id" : "Loading..."
+  },
+  {
+    "Name" : "Focused Dispelling",
+    "Level" : null,
+    "Superschool" : "Skill",
+    "School" : "Spellcraft",
+    "Type" : "",
+    "Description" : "You gain advantage to Spellcraft checks to dispel or counterspell.",
+    "id" : "Loading..."
+  }
+]

@@ -1,0 +1,39 @@
+;Worn/Carried:
+*Monk's Outfit
+**Ring of Protection +4
+**Cloak of Resistance +5
+**Amulet of Health/Wisdom +6
+**Monk's Belt (+3 to monk weapons)
+**Slippers of Water Walking
+**Ring of Jumping
+*+1 Keen Dragonbane Warspear
+*Kama
+*Sling
+*13 Bullets
+*Spyglass
+*(Potions)
+*(Backpack)
+
+;Potions:
+*1 oil of Magic Weapon
+*1 potion of Cure Critical Wounds
+
+;Backpack:
+*Traveler's Outfit
+*Flint and steel
+*Sewing needle and thread
+*Brass cup
+*4 oz. Incense
+*Wooden Holy Symbol
+*(Foodstuffs)
+*(Wealth)
+
+;Foodstuffs:
+*2 days of trail rations
+*1 full waterskin
+
+;Wealth:
+42 GP
+27 SP
+29 CP
+8 PP

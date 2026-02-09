@@ -1,0 +1,1 @@
+A dilemma occurs to me. How do I design this class without giving away too much of the empire's secrets?

@@ -1,0 +1,10 @@
+{{Deity
+|Image=Aio.jpg
+|Name=Aio
+|Religions=[[Zandarism]]
+|Alignment=NG
+|Domains=all
+|Divine Rank=20
+}}
+
+In the [[Zandarism|Zandarist]] religion, Aio is the creator of the cosmos, and of the elder gods [[Zanish]] and [[Dalai]]. She is seen as benevolent, but detached. She is rarely worshipped as a patron deity, and does not often choose to grant her power to clerics. Those few who are so blessed are always a special case (thus the lack of restricted domains).

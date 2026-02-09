@@ -1,0 +1,8 @@
+The Nar are a statuesque and beautiful people, with pale skin, predominantly blonde hair and blue eyes. Their society is old, and, until the Imperial conquest, quite static. Men and women adventurers traditionally held very different roles, with men following the path of the warrior, and women learning the ways of magic. In the modern era, they have been forced to adapt, and it is not uncommon to see men learning the craft of witches, and women taking up the sword. Still, criticism for their archaic ways is rarely undue.
+
+===Racial Traits===
+* Bonus feat at 1st level
+* Bonus skill point at each level (4 points at 1st level)
+* +2 bonus to Handle Animal, Knowledge (Nature), and Survival checks, as well as a +4 bonus to Knowledge (architecture and engineering) checks to build ships.
+* '''Ancestor's Blessing (Su)''': A Nar gains a +2 racial bonus to one ability score of her choice, chosen at first level. This ability is magical in nature, and is thus subject to effects which block magic, such as ''antimagic field''.
+* '''Guardian Spirit (Su)''': A Nar can call upon her ancestors to protect her from harm. This functions as the ''Protection from Evil'' spell, usable on herself only, once per day per level.

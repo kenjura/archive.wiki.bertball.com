@@ -1,0 +1,25 @@
+{{Monster
+|Name=Dedicated Wright
+|CR=1/2
+|Size=Tiny
+|Type=Construct
+|Hit Dice=Construct 1
+|Base Statistics=BAB +0, BF +0, BR +0, BW +0
+|Abilities=Str 12 Dex 11 Con - Int 10 Wis 11 Cha 7
+|HP=5
+|Initiative=+0
+|Movement=10 ft
+|Space/Reach=2 1/2 ft/0 ft
+|Attacks=Hammer +3, 1d3+1, 20/x2.
+|AC=12 (+2 size)
+|Special Defenses=Construct traits, Darkvision 60'
+|Skills=Craft (Any) +7, Craft (Any) +4
+|Feats=Skill Focus (Craft)
+|Treasure=None.
+}}
+
+;Creation
+*Body requires 100 gp of Light crossbow
+*Animation requires 2,100 gp worth of arcane components and 120 xp.
+
+;Finish Items: Can finish magical items after creator starts them.

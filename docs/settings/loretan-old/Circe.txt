@@ -1,0 +1,17 @@
+{{Character|
+fgcolor=#fff|
+bgcolor=#000|
+| image=[[Image:Circe.jpg|250px|Unknown]]|
+| name=Circe
+| aliases=none
+| gender=Female
+| race=half-faen
+| dob=
+| pob=Unknown
+| occupation=Bard
+| affiliations=
+| spouse=None
+| children=None
+| class={{class table|[[Druid]]|2|[[Siren]]|1}}|
+| alignment=[[Chaotic Good]]
+}}

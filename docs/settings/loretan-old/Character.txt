@@ -1,0 +1,64 @@
+<includeonly>{| class="toccolours" style="float:right; margin:0 0 0.5em 1em; width:21em; clear:right;"
+|- class{{{image|}}}="hiddenStructure"
+| colspan="2" style="text-align:center" | {{{image}}}
+|-
+!colspan=2 style="font-size: larger; background-color:{{{bgcolor|#000}}}; color:{{{fgcolor|#fff}}};" |
+
+{{{name}}}
+
+|-
+|valign="top"|'''Aliases''' || {{{aliases|''Unknown''}}}
+|-
+|valign="top"|'''Gender''' || {{{gender|''Unknown''}}}
+|-
+|valign="top"|'''Race''' || {{{race|''Unknown''}}}
+|-
+|valign="top"|'''Height''' || {{{height|''Unknown''}}}
+|-
+|valign="top"|'''Hair''' || {{{hair|''Unknown''}}}
+|-
+|valign="top"|'''Eyes''' || {{{eyes|''Unknown''}}}
+|-
+|valign="top"|'''Complexion''' || {{{complexion|''Unknown''}}}
+|- 
+|valign="top"|'''Date of Birth''' || {{{dob|''Unknown''}}}
+|-
+|valign="top"|'''Place of Birth''' || {{{pob|''Unknown''}}}
+{{#if: {{{dod|}}}|
+{{!}}- 
+{{!}}valign="top"{{!}}'''Date of Death'''{{!}}{{!}} {{{dod|''Unknown''}}}
+}}
+|-
+|valign="top"|'''Occupation''' || {{{occupation|''Unknown''}}}
+|-
+|valign="top"|'''Affliiation(s)'''|| {{{affiliations|''Unknown''}}}
+|-
+|valign="top"|'''Spouse'''|| {{{spouse|''Unknown''}}}
+|-
+|valign="top"|'''Children'''|| {{{children|''Unknown''}}}
+|-
+|valign="top"|'''Class''' || {{{class|''Unknown''}}}
+|-
+|valign="top"|'''Alignment''' || {{{alignment|''Unknown''}}}
+|}</includeonly><noinclude>
+==Usage==
+<pre><nowiki>
+{{Character
+| image     =
+| name      =
+| home      =
+| gender    =
+| race      =
+| age       =
+| dob       =
+| class     =
+| alignment =
+}}
+</nowiki></pre>
+You can specify birth year if known, or (approximate) age if not, but there is no need to specify both.
+
+''Example:''
+{{Character}}
+
+[[Category:Infoboxes|Character]]
+</noinclude>

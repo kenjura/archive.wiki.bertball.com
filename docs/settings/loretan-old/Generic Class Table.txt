@@ -1,0 +1,325 @@
+<includeonly><table cellspacing="0" class="ClassChart">
+<caption><b>{{#if: {{{Caption|}}}|{{{Caption|}}}}}</b></caption>
+<tr>
+<th>Level</th>
+<th{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{Header1|}}}}}</th>
+<th{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{Header2|}}}}}</th>
+<th{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{Header3|}}}}}</th>
+<th{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{Header4|}}}}}</th>
+<th{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{Header5|}}}}}</th>
+<th{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{Header6|}}}}}</th>
+<th{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{Header7|}}}}}</th>
+<th{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{Header8|}}}}}</th>
+<th{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{Header9|}}}}}</th>
+<th{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{Header10|}}}}}</th>
+</tr>
+{{#ifexpr: {{{Max Level|}}} >= 1|<tr class="odd">
+<td>1st</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R1|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R1|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R1|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R1|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R1|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R1|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R1|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R1|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R1|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R1|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 2|<tr class="even">
+<td>2nd</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R2|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R2|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R2|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R2|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R2|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R2|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R2|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R2|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R2|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R2|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 3|<tr class="odd">
+<td>3rd</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R3|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R3|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R3|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R3|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R3|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R3|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R3|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R3|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R3|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R3|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 4|<tr class="even">
+<td>4th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R4|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R4|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R4|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R4|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R4|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R4|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R4|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R4|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R4|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R4|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 5|<tr class="odd">
+<td>5th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R5|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R5|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R5|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R5|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R5|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R5|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R5|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R5|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R5|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R5|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 6|<tr class="even">
+<td>6th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R6|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R6|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R6|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R6|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R6|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R6|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R6|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R6|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R6|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R6|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 7|<tr class="odd">
+<td>7th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R7|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R7|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R7|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R7|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R7|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R7|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R7|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R7|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R7|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R7|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 8|<tr class="even">
+<td>8th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R8|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R8|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R8|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R8|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R8|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R8|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R8|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R8|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R8|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R8|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 9|<tr class="odd">
+<td>9th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R9|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R9|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R9|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R9|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R9|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R9|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R9|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R9|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R9|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R9|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 10|<tr class="even">
+<td>10th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R10|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R10|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R10|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R10|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R10|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R10|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R10|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R10|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R10|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R10|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 11|<tr class="odd">
+<td>11th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R11|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R11|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R11|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R11|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R11|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R11|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R11|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R11|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R11|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R11|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 12|<tr class="even">
+<td>12th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R12|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R12|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R12|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R12|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R12|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R12|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R12|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R12|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R12|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R12|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 13|<tr class="odd">
+<td>13th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R13|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R13|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R13|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R13|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R13|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R13|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R13|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R13|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R13|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R13|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 14|<tr class="even">
+<td>14th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R14|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R14|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R14|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R14|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R14|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R14|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R14|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R14|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R14|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R14|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 15|<tr class="odd">
+<td>15th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R15|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R15|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R15|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R15|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R15|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R15|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R15|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R15|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R15|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R15|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 16|<tr class="even">
+<td>16th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R16|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R16|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R16|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R16|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R16|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R16|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R16|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R16|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R16|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R16|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 17|<tr class="odd">
+<td>17th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R17|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R17|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R17|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R17|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R17|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R17|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R17|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R17|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R17|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R17|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 18|<tr class="even">
+<td>18th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R18|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R18|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R18|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R18|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R18|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R18|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R18|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R18|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R18|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R18|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 19|<tr class="odd">
+<td>19th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R19|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R19|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R19|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R19|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R19|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R19|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R19|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R19|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R19|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R19|}}}}}</td>
+</tr>}}
+{{#ifexpr: {{{Max Level|}}} >= 20|<tr class="even">
+<td>20th</td>
+<td{{#if: {{{Header1|}}}|| style="display: none;"}}>{{#if: {{{Header1|}}}|{{{C1_R20|}}}}}</td>
+<td{{#if: {{{Header2|}}}|| style="display: none;"}}>{{#if: {{{Header2|}}}|{{{C2_R20|}}}}}</td>
+<td{{#if: {{{Header3|}}}|| style="display: none;"}}>{{#if: {{{Header3|}}}|{{{C3_R20|}}}}}</td>
+<td{{#if: {{{Header4|}}}|| style="display: none;"}}>{{#if: {{{Header4|}}}|{{{C4_R20|}}}}}</td>
+<td{{#if: {{{Header5|}}}|| style="display: none;"}}>{{#if: {{{Header5|}}}|{{{C5_R20|}}}}}</td>
+<td{{#if: {{{Header6|}}}|| style="display: none;"}}>{{#if: {{{Header6|}}}|{{{C6_R20|}}}}}</td>
+<td{{#if: {{{Header7|}}}|| style="display: none;"}}>{{#if: {{{Header7|}}}|{{{C7_R20|}}}}}</td>
+<td{{#if: {{{Header8|}}}|| style="display: none;"}}>{{#if: {{{Header8|}}}|{{{C8_R20|}}}}}</td>
+<td{{#if: {{{Header9|}}}|| style="display: none;"}}>{{#if: {{{Header9|}}}|{{{C9_R20|}}}}}</td>
+<td{{#if: {{{Header10|}}}|| style="display: none;"}}>{{#if: {{{Header10|}}}|{{{C10_R20|}}}}}</td>
+</tr>}}
+</table></includeonly><noinclude>
+Expects a Max Level from 1-20.
+
+Expects 1-5 headers in the format "Header1", "Header2" etc.
+
+For each header, define variables for each row, in the format:
+ C1_R1=Foo
+ C1_R2=Bar
+ etc
+
+Where C stands for column and R stands for row.
+
+==Example Area==
+{{Generic Class Table
+|Max Level=10
+|Header1=Foos
+|Header2=Bars
+|Header3=Blees
+|C1_R1=Foo1
+|C1_R2=Foo2
+|C1_R3=Foo3
+|C1_R4=Foo4
+|C1_R5=Foo5
+|C1_R6=Foo6
+|C1_R7=Foo7
+|C1_R8=Foo8
+|C1_R9=Foo9
+|C1_R10=Foo10
+|C2_R1=Bar1
+|C2_R2=Bar2
+|C2_R3=Bar3
+|C2_R4=Bar4
+|C2_R5=Bar5
+|C2_R6=Bar6
+|C2_R7=Bar7
+|C2_R8=Bar8
+|C2_R9=Bar9
+|C2_R10=Bar10
+|C3_R1=Blee1
+|C3_R2=Blee2
+|C3_R3=Blee3
+|C3_R4=Blee4
+|C3_R5=Blee5
+|C3_R6=Blee6
+|C3_R7=Blee7
+|C3_R8=Blee8
+|C3_R9=Blee9
+|C3_R10=Blee10
+}}
+</noinclude>

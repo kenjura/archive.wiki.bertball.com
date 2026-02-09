@@ -1,0 +1,8 @@
+There are many cultures in the imperial homeland, but the differences between them have been diminished by centuries of integration. The modern imperial is distinguished by their predilection for technology and cosmopolitan pursuits.
+
+'''Racial Traits'''
+*Bonus feat at 1st level
+*Bonus skill point at each level (4 points at 1st level)
+*+2 racial bonus to Craft, Knowledge, and Use Technological Device checks.
+*Gain any two skills as class skills.
+*Spellcasting Prodigy: Treat your mental ability score for your primary spellcasting class, if any, as if it were 2 points higher for the purposes of bonus spells, save DC's, and maximum spell level.

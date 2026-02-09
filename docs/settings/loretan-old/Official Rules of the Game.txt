@@ -1,0 +1,14 @@
+[http://www.bertball.com/wiki/index.php/SRD MySRD]: the official MySRD source. (If you notice a discrepancy between this and the [http://www.bertball.com/MySRD MySRD] web site, please correct it in the wiki or ask the maintainer of MySRD.)
+
+
+Rules in any expanded book in the following list are allowed, with explicit clearance from the DM:
+*Spell Compendium
+*Player's Handbook II
+*Complete ***
+*Races of ***
+
+All rules appearing in this wiki overlap and supercede the SRD. (The spells listed for the [[Artificer]] use descriptions per the Eberron Campaign Setting handbook, with the exception that all casting times that were originally 1 minute are now 1 action.)
+
+
+==Exceptions==
+*Monks may take ranks in Autohypnosis as a class skill.

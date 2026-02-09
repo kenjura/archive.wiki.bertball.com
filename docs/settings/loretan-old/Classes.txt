@@ -1,0 +1,8 @@
+Some thoughts about the Biomancer prestige class:
+*Could have a good Fort save, as they are frequently exposed to natural toxins. Maybe a d6. Poor BAB.
+*Could potentially have Poison use.
+*Should require 8 ranks of Knowledge(nature), 8 ranks of Knowledge(arcana), 4 ranks of Heal, Spell Focus(Transmutation), and both Alter Self and Animorph (effectively preventing anyone but Bards and Wizards from taking this class).
+*Could allow for a slightly expanded spells known list (some of the plant/animal spells, no healing except Regeneration).
+*Should allow creation of a Chimaera.
+*+1 arcane spellcasting at each level
+-[[User:Tallas|Tallas]] 11:12, 16 July 2007 (EDT)

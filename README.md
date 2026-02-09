@@ -1,0 +1,1 @@
+This is an archive of multiple wiki sites used by a private gaming group for personal reasons. It is held in a public repository for ease of access and backup purposes. The content is not intended for public use or distribution, and all rights are reserved by the original creator. Please refer to the LICENSE.md file for more information on usage rights and restrictions.

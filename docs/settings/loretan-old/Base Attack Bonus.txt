@@ -1,0 +1,8 @@
+{{#switch: {{{Type}}}
+| High = +{{#expr: {{{Level}}} - 0.4999 round 0}}
+| Medium = +{{#expr: {{{Level}}} * 0.75 - 0.4999 round 0}}
+| Low = +{{#expr: {{{Level}}} * 0.50 - 0.4999 round 0}}
+| ?
+}}<noinclude>
+Expecting values for <nowiki>{{{Type}}}</nowiki> [High,Medium,Low] and <nowiki>{{{Level}}}</nowiki> [1-20].
+</noinclude>

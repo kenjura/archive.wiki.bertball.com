@@ -1,0 +1,88 @@
+;Foodstuffs:
+*224 person-days of food
+*144 person-days of water (obsolete)
+
+;Raw Materials (Current):
+*92,000 GP of Ship Hardware
+
+;Raw Materials (Lost):
+*5,450 lbs. of wood
+*2,400 lbs. of silk rope (24,000 feet)
+*1,600 lbs. of hemp rope (8,000 feet)
+*4,570 lbs. of sail
+*1,650 lbs. of hardware
+*100 sheets of paper
+
+
+;Finished Goods:
+* 100 Arrows
+* Acid x4
+
+;Magic Items:
+* +1 Quarterstaff
+* Chime of Opening 7 Charges
+* Decanter of Endless Water
+* Folding Boat    
+* Handy Haversack (Carried when off-ship by Saranac)
+* Horn of Fog
+* MC Light Armor +2
+* Huge Dragon Skin
+* Breastplate
+* Helm of Underwater Action
+* +1 Quarterstaff
+* +2 Headband of Int
+
+;Potions:
+* Barkskin +2
+* Blur
+* Cure Light Wounds
+* Magic Fang
+* Protection From Arrows
+* Resist Energy
+* Cure Light Wounds
+* Healing (Unknown)
+* Reduce Person
+* Reduce Person
+* Invisibility
+* Invisibility
+* Cat's Grace
+
+;Scrolls
+* Control Winds
+* Fireball
+* Hold Person
+* Inflict Serious
+* Invisibility
+* Invisibility Sphere
+* Mass Inflict Light Wounds
+* Meld into Stone
+* Plane Shift
+* Prayer
+* Sculpt Sound
+* See Invisibility (I think this was used last session by Claudius)
+* Summon Monster II
+* Summon Monster II
+* Summon Monster V
+* Tiny Hut
+* Wall of Fire
+* Warp Wood
+* Disguise Self
+* Shield
+* Charm Person
+* Magic Weapon
+* Silent Image
+
+;Wands:
+* Wand of Detect Magic
+* Detect Secret Doors
+* Daylight (50 Charges)
+
+;Enchanted Crew:
+*Little Varuna Mk. 2
+*Little Mitra
+*Little Akasha
+*Little Epinora
+*Little Medine
+
+;Useful
+*1000 GP supermap.

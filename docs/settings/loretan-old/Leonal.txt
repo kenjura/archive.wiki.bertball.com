@@ -1,0 +1,34 @@
+The fierce and proud Leonals, second in size and power only to the Tigrans, make natural leaders among their kind. Standing six feet at the shoulder, they are imposing in height as well as build. They have anthropomorphic bodies, and are naturally bipedal, though they can run on all fours under certain circumstances (no shoes, pants, or held objects, for starters).
+
+They worship no god, preferring instead to venerate their ancestors. Theirs is a warrior culture, with the strongest warrior claiming leadership of the pride. Even modern, diplomatic Shah'numan leaders are accomplished warriors, though not necessarily the strongest among their modestly large kingdom.
+
+Their name means "Hunters of the Mountain".
+
+=== Shah'numan Racial Traits ===
+*Medium size
+*Ground speed: 30'
+*+2 Str, -2 Int
+*+2 racial bonus on Balance, Intimidate checks.
+*Low-light vision
+*Scent
+*Roar (Su): Once per day, a leonal can unleash a roar that affects all enemies in a 30-ft cone. Creatures failing a will save (DC 10 + 1/2 HD + Cha) are ''frightened'' for one round; if they pass the save, they are instead ''shaken'' for one round. This is a supernatural, mind-affecting, fear effect.
+*Automatic Languages: Yadish
+
+=== Shah'numan Racial Levels ===
+;Hit Points:6 per level
+;Skills:As fighter
+;Skill Points:2 + Int
+;Proficiencies:Simple and martial weapons, all armor and shields.
+
+{{Class Chart
+|Max Level=3
+|Base Attack=High
+|Fort Save=High
+|Ref Save=Low
+|Will Save=Low
+|Special1=+2 Str, +2 Cha, roar 3/day
+|Special2=+2 Con, +2 Int, bite attack (1d6+Str)
+|Special3=+2 Str, +2 Cha, improved roar 1/day
+}}
+
+;Improved Roar: Enemies in 30 ft cone must pass will save (DC 10 + 1/2 HD + Cha) or be ''panicked'' for 1d4 rounds; if they pass they save, they are still ''shaken'' for the duration.

@@ -1,0 +1,30 @@
+Idea: Imperata GorunovaVedic Calendar]] measures time by the motion of celestial bodies, each with their own, arbitrary orbital period. The [[Imperial Chronology|Imperial Calendar]] resets to 0 every time a new Emperor is crowned. To make matters worse, the length of a year in either system is different.
+
+For game purposes, the Vedic Calendar is used, though most in-game figures will refer to concepts existing only in the Imperial calendar such as "weeks". If it is important to track weeks and months, the Imperial Calendar should be used. For historical purposes, the Vedic Calendar is more useful, since it presents a consistent chronology going back almost 4000 years.
+
+{|
+!Vedic Year
+!Event
+|-
+|c.-1,000,000||The ancient civilization fell. The Great Cycle begins. (According to [[Shaivist Zandarism]] and other shamanist religions)
+|-
+|c.-21,000||The current cycle begins.
+|-
+|c.-11,000||Humans begin to migrate to the northern continent.
+|-
+|0||Beginning of the Vedic Calendar.
+|-
+|874||Height of the first Indigan empire.
+|-
+|1905||Height of the Esseni empire.
+|-
+|2324||Birth of Rurik, legendary Nar figure
+|-
+|2788||Height of the Nar empire.
+|-
+|2868||Birth of Isaac, first emperor of the Riftlands. (Imperial year 0.Isaac)
+|-
+|3393||Height of the second Indigan empire. (Imperial year 44.Zorineus)
+|-
+|3993||Current year. (Imperial year 99.Gorunagus)
+|}

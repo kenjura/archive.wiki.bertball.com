@@ -1,0 +1,31 @@
+<table style="width: 6in; background: #EEE;" cellspacing="3" cellpadding="2">
+<tr>
+<td style="background: white;">
+;Name:{{{Name|}}}
+;Size:{{{Size|}}} vehicle
+;Propulsion:{{{Propulsion|}}}
+;Speed:{{{Speed|}}} (Turns-to-Square: {{{TTS|}}}) (Overage: {{{Overage|}}})
+;Max Course Change:{{{Max Course Change|}}}
+;Watch:{{{Watch|}}}
+;Complement:{{{Complement|}}}
+</td>
+<td style="background: white;">
+{{{Image|}}}
+</td>
+</tr>
+<tr>
+<td style="background: white;">
+;Armor Class:{{{AC|}}}
+;Hit Points:{{{HP|}}}
+;Hardness:{{{Hardness|}}}
+;Sail AC:{{{Sail AC|}}}
+;Sail HP:{{{Sail HP|}}}
+;Sail Hardness:{{{Sail Hardness|}}}
+;Sail AC:{{{Sail AC|}}}
+</td>
+<td style="background: white;">
+;Mounts: {{{Mounts|}}}
+;Configuration: {{{Configuration|}}}
+</td>
+</tr>
+</table>

@@ -1,0 +1,17 @@
+{{Character|
+fgcolor=#fff|
+bgcolor=#000|
+| image=[[Image:Calyx.jpg|250px|Unknown]]|
+| name=Calyx Tigash Rego, Clan Ludarii
+| aliases=Cal
+| gender=Male
+| race=Verian
+| dob=X-16
+| pob=The ''Neried's Dance''
+| occupation=Thief, pirate
+| affiliations=The Convocation of the Veris
+| spouse=None
+| children=None
+| class={{class table|[[Rogue]]|4|[[Fighter]]|2}}|
+| alignment=[[Chaotic Good]]
+}}

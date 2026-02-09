@@ -1,0 +1,302 @@
+<includeonly><table cellspacing="0" class="ClassChart">
+<tr>
+<th>Level</th>
+<th>Base Attack</th>
+<th>Fort Save</th>
+<th>Ref Save</th>
+<th>Will Save</th>
+<th>Special</th>
+</tr>
+
+{{#ifexpr: {{{Max Level|0}}} >= 1|
+{{Class Chart Level
+|Level=1
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special1|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 2|
+{{Class Chart Level
+|Level=2
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special2|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 3|
+{{Class Chart Level
+|Level=3
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special3|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 4|
+{{Class Chart Level
+|Level=4
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special4|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 5|
+{{Class Chart Level
+|Level=5
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special5|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 6|
+{{Class Chart Level
+|Level=6
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special6|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 7|
+{{Class Chart Level
+|Level=7
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special7|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 8|
+{{Class Chart Level
+|Level=8
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special8|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 9|
+{{Class Chart Level
+|Level=9
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special9|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 10|
+{{Class Chart Level
+|Level=10
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special10|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 11|
+{{Class Chart Level
+|Level=11
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special11|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 12|
+{{Class Chart Level
+|Level=12
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special12|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 13|
+{{Class Chart Level
+|Level=13
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special13|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 14|
+{{Class Chart Level
+|Level=14
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special14|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 15|
+{{Class Chart Level
+|Level=15
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special15|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 16|
+{{Class Chart Level
+|Level=16
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special16|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 17|
+{{Class Chart Level
+|Level=17
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special17|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 18|
+{{Class Chart Level
+|Level=18
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special18|}}}
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 19|
+{{Class Chart Level
+|Level=19
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special19|}}}
+
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+{{#ifexpr: {{{Max Level|0}}} >= 20|
+{{Class Chart Level
+|Level=20
+|Base Attack={{{Base Attack}}}
+|Fort Save={{{Fort Save}}}
+|Ref Save={{{Ref Save}}}
+|Will Save={{{Will Save}}}
+|Special={{{Special20|}}}
+
+|Use Special Links={{{Use Special Links|}}}
+
+}}
+}}
+
+</table></includeonly>
+<noinclude>
+Generates a class chart.
+
+Expected values:
+*Max Level (1-20)
+*Base Attack (High,Medium,Low)
+*Fort Save (High,Low)
+*Ref Save (High,Low)
+*Will Save (High,Low)
+
+Optional values:
+*Special[n] (what goes in the special column for level n: e.g. <nowiki>|Special7=Improved Narr</nowiki> will put "Improved Narr" in the Special column for level 7.</nowiki>
+*Spell Advancement (e.g. "+1 to existing arcane spellcaster level", same on all rows)
+*Spell Advancement Exclude[n] (any non-blank value: e.g. <nowiki>|Spell Advancement Exclude3=true</nowiki> will block the Spell Advancement message for level 3 only.)
+*Spell Progression (Wizard,Sorcerer,Bard,etc)
+*Use Special Links (if true, special abilities will be links in the format <nowiki>[[#{{{Special|}}}]]</nowiki>
+
+Test area:
+{{Class Chart
+|Max Level=20
+|Base Attack=Medium
+|Fort Save=Low
+|Ref Save=Low
+|Will Save=High
+|Special1=Narr
+|Special7=Improved Narr
+|Special13=Superior Narr
+}}
+</noinclude>

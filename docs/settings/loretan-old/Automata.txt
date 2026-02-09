@@ -1,0 +1,17 @@
+Automata are servants created by [[artificer]]s to do the work of humans. They can accomplish tasks ranging from simple brute labor to surprisingly dexterous craftsmanship.
+
+The most basic automaton is the [http://bertball.com/mysrd/srd/monsters/homunculus.htm homonculus], a simple servant capable of only the most primitive tasks, essentially the same as a wizard's familiar. However, more capable automatons exist.
+
+(Note to someone with the Eberron books or intact PDFs: please post the Eberron homonculi)
+
+*[[Mechanical mariner]]
+*[[Cast iron cannoneer]]
+*Tin soldiers:
+**[[Tin trooper]]
+**[[Tin titan]]
+*Eberron Homunculii
+**[[Arbalester]]
+**[[Dedicated Wright]]
+**[[Iron Defender]]
+**[[Packmate]]
+**[[Persistent Harrier]]

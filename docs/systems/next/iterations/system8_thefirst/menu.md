@@ -1,0 +1,13 @@
++ [Home](../../../system8)
++ [Skills](../../../system8/Skills)
++ [Feats](../../../system8/Feats)
++ [Powers](../../../system8/Powers)
++ [Gear](../../../system8/Gear)
+  + [Money](../../../system8/Gear/Money)
+  + [Starting Equipment](../../../system8/Gear/Starting/ Equipment)
+  + [Armor](../../../system8/Gear/Armor)
+  + [Weapons](../../../system8/Gear/Weapons)
+  + ---
+  + [Magic Items](</system8/Gear/Magic Items.md>)
+  + [Alchemy](../../../system8/Gear/Alchemy)
+  + [Blacksmithing](../../../system8/Gear/Blacksmithing)

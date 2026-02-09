@@ -1,0 +1,35 @@
+[[Image:Saranac-wiki.jpg|thumb|300px|right|A Tigran warrior.]]
+The Tigrans are the mightiest of Catfolk, larger and stronger even than Leonals. They are a conquered people, whose superior strength was outdone by the numbers of the Leonals long ago, and serve the Leonal King with bitter resolve. Honor is very important to Tigrans, and their system of honor keeps them bound to the Leonal's service.
+
+Their name means "Hunters of the Jungle".
+
+=== Shah'hadiz Racial Traits ===
+*Medium size
+*Ground speed: 30'
+*+2 Str, -2 Int, -2 Cha
+*+2 racial bonus on Move Silently checks.
+*+5 racial bonus on Intimidate checks.
+*Low-light vision
+*+2 racial bonus on grapple checks.
+*Your grapple damage is 1d4+Strength, and is either subdual or lethal.
+*Automatic Languages: Yadish
+
+=== Shah'hadiz Racial Levels ===
+;Hit Points:5 per level
+;Skills:As ranger
+;Skill Points:6 + Int
+;Proficiencies:Simple weapons, light and medium armor.
+
+{{Class Chart
+|Max Level=3
+|Base Attack=High
+|Fort Save=High
+|Ref Save=High
+|Will Save=Low
+|Special1=+2 Str, claw attack (1d4), +1 natural armor, +2 to trip and grapple
+|Special2=+2 Con, bite attack (1d6), +1 natural armor, scent
+|Special3=+2 Str, 2nd claw attack (1d4), +1 natural armor, pounce
+}}
+
+;Pounce:When you charge a flat-footed enemy with a grapple attack, if you successfully grapple the target, you may then take a full attack.
+;Bite Attack:This is a [http://bertball.com/mysrd/srd/specialAbilities.htm#naturalWeapons secondary attack], and thus is added to your normal attack pattern at a -5 to hit. The [http://bertball.com/mysrd/srd/monsterFeats.htm#multiattack Multiattack] feat reduces the penalty to -2. The damage is 1d6+Str.

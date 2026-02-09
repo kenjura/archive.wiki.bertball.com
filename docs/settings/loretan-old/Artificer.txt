@@ -1,0 +1,6 @@
+Please put the reserve points somewhere in this class.
+
+The generic class table template works like this:
+
+Or whatever the values are.
+-[[User:Kenjura|Kenjura]] 17:01, 21 August 2007 (EDT)

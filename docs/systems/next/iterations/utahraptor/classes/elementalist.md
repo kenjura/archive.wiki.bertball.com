@@ -1,0 +1,2 @@
+Ideas:
+- Seasonal power: each round or so, determine which power source is available. That one's free, the opposite is prohibited, and orthogonal ones are ok but weaker. Not based on current location, but invokes the concept of seasonality.

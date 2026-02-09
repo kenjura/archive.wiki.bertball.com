@@ -1,0 +1,43 @@
+<tr class="{{Odd or Even|Number={{{Level}}}}}">
+<td valign="top">{{Ordinal|Numeral={{{Level}}}}}</td>
+<td valign="top">{{Base Attack Bonus|Type={{{Base Attack}}}|Level={{{Level}}}}}</td>
+<td valign="top">{{Save Bonus|Type={{{Fort Save}}}|Level={{{Level}}}}}</td>
+<td valign="top">{{Save Bonus|Type={{{Ref Save}}}|Level={{{Level}}}}}</td>
+<td valign="top">{{Save Bonus|Type={{{Will Save}}}|Level={{{Level}}}}}</td>
+<td valign="top">{{#if: {{{Special|}}}|
+{{#if: {{{Use Special Links|}}}|[[#{{{Special|}}}|{{{Special|}}}]]|{{{Special|}}}}}
+}}</td>
+<td valign="top" style="display: {{ #if: {{{Spell Advancement|}}} |  | none }}">
+{{{Spell Advancement|}}}
+</td>
+{{#if: {{{Spell Progression|}}}|
+{{Spell Progression|Type={{{Spell Progression|}}}|Caster Level={{{Level|}}}}}
+}}
+</tr>
+<noinclude>
+Generates the HTML for one level in a [[Template:Class Chart|Class Chart]].
+
+Expected values:
+*Level (1-20)
+*Base Attack (High,Medium,Low)
+*Fort Save (High,Low)
+*Ref Save (High,Low)
+*Will Save (High,Low)
+
+Optional values:
+*Special (any text belonging in the "Special" column)
+*Spell Advancement (e.g. "+1 to existing arcane spellcaster level")
+*Use Special Links (if true, special ability has a link in the format <nowiki>[[#{{{Special}}}]]</nowiki>
+
+Test area:
+<table border="1">
+{{Class Chart Level
+|Level=7
+|Base Attack=Medium
+|Fort Save=High
+|Ref Save=High
+|Will Save=Low
+|Special=You get the narrs this level
+}}
+</table>
+</noinclude>

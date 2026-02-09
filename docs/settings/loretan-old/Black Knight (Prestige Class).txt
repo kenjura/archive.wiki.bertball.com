@@ -1,0 +1,24 @@
+==Prerequisites==
+;Arcane spells:Ability to cast arcane spells of 3rd level. Specialized in evocation, or sorcerer with at least 50% of known spells as evocations.
+;Proficiencies:Martial weapon proficiency in at least one weapon. Light armor proficiency.
+
+==Class Chart==
+{{Class Chart
+|Max Level=10
+|Base Attack=Medium
+|Fort Save=High
+|Ref Save=Low
+|Will Save=High
+|Special1=Spell advancement
+|Special2=
+|Special3=
+|Special4=
+|Special5=
+|Special6=
+|Special7=
+|Special8=
+|Special9=
+|Special10=
+}}
+
+==Special Abilities==

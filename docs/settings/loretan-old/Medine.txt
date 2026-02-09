@@ -1,0 +1,17 @@
+{{Character|
+fgcolor=#fff|
+bgcolor=#000|
+| image=[[Image:Medine.jpg|250px|Medine]]|
+| name=Medine Jai Tuhina
+| aliases=Rajakumari Tuhina
+| gender=Female
+| race=Indigan
+| dob=10/1/x-19
+| pob=Japuri, Pavarta Sveta, Southern League
+| occupation=Mercenary
+| affiliations=
+| spouse=Engaged to Ajay Shreyas
+| children=None
+| class=Monk
+| alignment=Lawful Good
+}}

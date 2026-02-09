@@ -1,0 +1,27 @@
+{|
+!Class!!Amount(average)
+|-
+|Artificer||5d4 x 10 (125 gp)
+|-
+|Barbarian||4d4 x 10 (100 gp)
+|-
+|Bard||4d4 x 10 (100 gp)
+|-
+|Cleric||5d4 x 10 (125 gp)
+|-
+|Druid||2d4 x 10 (50 gp)
+|-
+|Fighter||6d4 x 10 (150 gp)
+|-
+|Monk||5d4 (12.5 gp)
+|-
+|Paladin||6d4 x 10 (150 gp)
+|-
+|Ranger||6d4 x 10 (150 gp)
+|-
+|Rogue||5d4 x 10 (125 gp)
+|-
+|Sorcerer||3d4 x 10 (75 gp)
+|-
+|Wizard||3d4 x 10 (75 gp)
+|}

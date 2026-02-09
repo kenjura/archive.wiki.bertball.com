@@ -1,0 +1,11 @@
+<includeonly>{{ #ifexpr: {{{Number}}} mod 2 = 1|Odd|Even }}</includeonly><noinclude>
+ <nowiki>{{ #ifexpr: {{{Number}}} mod 2 = 1|Odd|Even }}</nowiki>
+
+Expecting an integer, will return "Odd" or "Even".
+
+Test Area:
+:2 -> {{Odd or Even|Number=2}} ({{ #expr: 2 mod 2 }})
+:7 -> {{Odd or Even|Number=7}} ({{ #expr: 7 mod 2 }})
+:13 -> {{Odd or Even|Number=13}} ({{ #expr: 13 mod 2 }})
+:500 -> {{Odd or Even|Number=500}} ({{ #expr: 500 mod 2 }})
+</noinclude>

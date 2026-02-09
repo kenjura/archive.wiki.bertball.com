@@ -1,0 +1,38 @@
+;At Hand:
+*Spectral Armor (+3 full plate of creepiness)
+*Explorer's Outfit
+*Scimitar
+*Short Sword
+*Dagger (x4)
+*''+2 greatsword''
+*Mighty composite longbow (+3) (98 arrows)
+*Backpack
+*Fire Orb
+*Cloak of Resistance +3
+*Ring of Protection (from evil)
+
+;Consumable Magic Items:
+
+;Backpacked:
+*Traveler's Outfit
+*Flint and steel
+*Sewing needle and thread
+*Chalk (x4)
+*Crowbar
+*Flask (empty)
+*Hammer
+*Rope, Hempen (50 ft.)
+*Whetstone
+*Thieves' Tools
+*Fishing Gear
+*Twine (100 ft.)
+*All foodstuffs
+*All wealth
+
+;Foodstuffs:
+*6 days of trail rations
+*1 full waterskin
+
+;Wealth:
+33756 GP
+24 SP
